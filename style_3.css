@@ -1,0 +1,51 @@
+header {
+    background-color: rgb(12, 12, 71);
+    color: aliceblue;
+    width: auto;
+    height: 60px;
+    padding-left: 20px;
+}
+
+#Marwadi {
+    padding-top: 10px;
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+   nav a {
+            color: rgb(212, 43, 43);
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+#ram {
+    background-color: red;
+    color: aliceblue;
+    height: 700px;
+    width: 180px;
+    padding-left: 50px;
+    padding-top: 5px;
+    /* position:fixed; */
+}
+
+#recent{
+    margin-left: 300px;
+    padding: 20px;
+    display: inline;
+}
+
+#placements{
+    background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            text-align: center;
+}
+
+#ra{
+    display: flex;
+            gap: 20px;
+            display: inline;
+}
